@@ -7,7 +7,8 @@ Progress log:
 
 28.07.21 - Got positive feedback and started gathering information about everything related.
 
-31.07.21 - Successfully unpacked package.dat alongside with toc.dat
+31.07.21 - Successfully unpacked package.dat alongside with toc.dat (somehow)
 
 06.08.21 - Made this wiki
 
+07.08.21 - Finally guessed out package.dat archive type (zlib nodeflate)
