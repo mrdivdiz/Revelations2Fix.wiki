@@ -10,4 +10,8 @@ Game is patched to v1.04, CPU/GPU is under max overclock (494/222/222/166 for CP
 
 Game will be launched in two resolutions for test purposes: 960x544 and 480x272 (four times lower).
 
-Also, as game filter even IB with linear filtering, I disabled any filtration (SCE_GXM_TEXTURE_FILTER_LINEAR -> SCE_GXM_TEXTURE_FILTER_POINT) using [https://github.com/swosho/Vita-Bilinear](Vita Billinear fork)
+Also, as game filter even IB with linear filtering, I disabled any filtration (SCE_GXM_TEXTURE_FILTER_LINEAR -> SCE_GXM_TEXTURE_FILTER_POINT) using https://github.com/swosho/Vita-Bilinear (recompiled)
+
+***
+
+
