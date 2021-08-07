@@ -16,12 +16,20 @@ Also, as game filter even IB with linear filtering, I disabled any filtration (S
 
 ![](https://github.com/mrdivdiz/Revelations2Fix/blob/main/images-wiki/sample1.png)
 
+Noticeable FPS drop in first cutscene in full resolution, but game still playable.No problems.CPU is not overloaded too.
 
 ![](https://github.com/mrdivdiz/Revelations2Fix/blob/main/images-wiki/sample2.png)
 
 
+Heavy FPS drop with unknown reason.Lower resolution doesnt help at all.I mean, even when I set 16 by 9 (pixels) fps here is still the same.
+
+One interesting thing about it that overclocking or downclocking ES4 here have no impact, but downclocking BUS (CPU <-> DRAM) from 222 to 111 can cause drop up to 10 FPS.
+
+CPU is not overloaded too.
 ![](https://github.com/mrdivdiz/Revelations2Fix/blob/main/images-wiki/sample3.png)
 
+Noticeable FPS drop in first cutscene in full resolution, but game still playable.No problems.CPU is not overloaded too.
 
 ![](https://github.com/mrdivdiz/Revelations2Fix/blob/main/images-wiki/sample4.png)
 
+Heavy FPS drop with full resolution.30 FPS in half res, but there are much places with same drops not related with resolution.
