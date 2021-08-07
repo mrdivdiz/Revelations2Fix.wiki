@@ -12,7 +12,7 @@ Game will be launched in two resolutions for test purposes: 960x544 and 480x272 
 
 Also, as game filter even IB with linear filtering, I disabled any filtration (SCE_GXM_TEXTURE_FILTER_LINEAR -> SCE_GXM_TEXTURE_FILTER_POINT) using https://github.com/swosho/Vita-Bilinear (recompiled)
 
-# Note that with modified version these drops related with resolution may disappear.
+### Note that with modified version these drops related with resolution may disappear.
 
 ***
 
