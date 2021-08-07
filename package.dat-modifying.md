@@ -38,3 +38,16 @@ _Usage:_
 
 5.As you found file you need to replace, open the old one with HxD, open package.dat, and search for this sound inside package.dat since it is uncompressed.
 6.Convert new sound to .wav 
+
+
+##Modifying textures
+
+Textures in .tex format (.dds), already separate from .arc, that`s the problem.
+
+Separate by bytes in HEX:
+
+0x0 - 0x4 (TEX. , archived - tEx of TeX) - signature of texture file
+
+0x5 - 0x1B - unknown raw data (maybe texture dimensions? idk lol)
+
+0x1C - end - Texture itself (pixel data in DXT1?still guessing, mre likely DXT5)
