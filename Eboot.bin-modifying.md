@@ -12,7 +12,6 @@ Values with no effect:
 
 _Can be usable in some cases, i.e. for example in_
 ![there](https://github.com/mrdivdiz/Revelations2Fix/blob/main/images-wiki/img1.png)
-![there](https://static.wikia.nocookie.net/residentevil/images/5/53/Resident_evil_revelations_2.0.0_cinema_1280.0.jpg/revision/latest?cb=20140902100629)
 Where high CPU overload caused by AI can drop FPS from 30 to ~25 or even lower.
 
 
