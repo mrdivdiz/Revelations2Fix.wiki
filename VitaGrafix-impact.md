@@ -14,14 +14,14 @@ Also, as game filter even IB with linear filtering, I disabled any filtration (S
 
 ***
 
-https://github.com/mrdivdiz/Revelations2Fix/blob/main/images-wiki/sample1.png
+![](https://github.com/mrdivdiz/Revelations2Fix/blob/main/images-wiki/sample1.png)
 
 
-https://github.com/mrdivdiz/Revelations2Fix/blob/main/images-wiki/sample2.png
+![](https://github.com/mrdivdiz/Revelations2Fix/blob/main/images-wiki/sample2.png)
 
 
-https://github.com/mrdivdiz/Revelations2Fix/blob/main/images-wiki/sample3.png
+![](https://github.com/mrdivdiz/Revelations2Fix/blob/main/images-wiki/sample3.png)
 
 
-https://github.com/mrdivdiz/Revelations2Fix/blob/main/images-wiki/sample4.png
+![](https://github.com/mrdivdiz/Revelations2Fix/blob/main/images-wiki/sample4.png)
 
