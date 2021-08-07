@@ -1,12 +1,12 @@
-## PCSF00728, patch 1.04
+### PCSF00728, patch 1.04
 
-Known & working values:
+## Known & working values:
 
 - 0:0xCCFE76 - IB width adress (used in vitagrafix successfully) (value range: 16 - 960, default 720)
 
 - 0:0xCCFE7E - IB height adress (used in vitagrafix successfully) (value range: 9 - 544, default 408)
 
-Values with no effect:
+## Values with no effect:
 
 0:0xD0E734 0x40000 - sceKernelChangeThreadCpuAffinityMask - as I can see, value of 80000 can add additional CPU core for internal job system.However, nor ThreadOptimizer, nor manual value changes takes no effect.
 
@@ -18,7 +18,7 @@ Where high CPU overload caused by AI can drop FPS from 30 to ~25 or even lower.
 0:0xCBA2F6 - sceKernelChangeThreadPriority
 
 
-Unknown values:
+## Unknown values:
 
 Parameter Buffer size?
 
