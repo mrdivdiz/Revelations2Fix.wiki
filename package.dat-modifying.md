@@ -1,0 +1,40 @@
+## Package.dat (& toc.dat) modifying
+
+Since every other version of this game contain its data very different way, it was a major headache to guess how to unpack vita version.
+
+In PC version, for example, you can see many different folders with regular MT Framework files, such as ARC (.dds textures) and SNGW (.ogg sounds)
+
+But in nativePSVita folder you can see only package.dat with size of 2,28 GB and toc,dat with size of 2.2 MB.
+
+After two weeks of exploring, man, im tired.But that`s what I got so far.
+
+## Total info
+
+Unknown reason why toc.dat exists.
+
+package.dat is zlib archive that contains everything, except .mp4 video files.
+
+The reason why Capcom packed it like that was that PSV use exFAT, which have no data cache and very large cluster size.So unpacked archive with exact same amount of data wii be around 8 GB instead of 2.28 on vita only because there is 69K of separate 1KB files.
+
+Each file have its signature (so you can find them through hex editor), but they have no names.
+
+So there comes current limitation: **modded files has to be equal or less size than original ones.**
+
+## Modifying sounds
+
+Sounds store in WAV format, with RIFF signature.Most of them have 12KHz frequency and 36Kbps for mono and 72 Kbps for stereo bitrate.
+
+It IS pretty compressed and sounds bad ingame, but currently there is no room for improvement.
+
+_Usage:_
+
+1.Perform Unpack (with the guide upper on the page).
+
+2.Extract all .wav files somewhere else or remove unnecessary files.
+
+3.As files have no real names, you have to guess which file you want to modify.
+
+4.Use MPC-HC player to open these files.
+
+5.As you found file you need to replace, open the old one with HxD, open package.dat, and search for this sound inside package.dat since it is uncompressed.
+6.Convert new sound to .wav 
