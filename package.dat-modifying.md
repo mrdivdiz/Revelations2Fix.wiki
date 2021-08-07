@@ -40,7 +40,7 @@ _Usage:_
 6.Convert new sound to .wav 
 
 
-##Modifying textures
+## Modifying textures
 
 Textures in .tex format (.dds), already separate from .arc, that`s the problem.
 
