@@ -23,26 +23,49 @@ Where high CPU overload caused by AI can drop FPS from 30 to ~25 or even lower.
 Parameter Buffer size?
 
 sceGxmGetRenderTargetMemSizes???
+
 #0:0xBF7436 uint32(0x93F0 + 4 * 1024 * 1024)
+
 #-1 mb endless loading
+
 #+1 no effect
+
 #+4 no effect
+
 #0:0xBF7436 uint32(0x8060 + 4 * 1024 * 1024) 
+
 #-1 no effect
+
 #-4 no effect
+
 #+4 no effect
+
 #0:0xBF743E uint32(0x8225 + 4 * 1024 * 1024) 
+
 #-4 crash at cutscene
+
 #-2 no effect
+
 #+4 no effect
+
 #0:0xBF7442 uint32(0xC20 + 4 * 1024 * 1024) 
+
 #-4 no effect
+
 #+4 no effect
+
 #0:0xBF73B8 uint32(0x93F0 - 4 * 1024 * 1024) 
+
 #+4 no effect
+
 #-4 no effect
+
 #0:0xBF73BC uint32(0x8060 - 4 * 1024 * 1024)  
+
 #+4 no effect
+
 #0:0xBF73C0 uint32(0x8225 + 12 * 1024 * 1024)  
+
 #0:0xBF73C4 uint32(0xC20 + 4 * 1024 * 1024) 
+
 
