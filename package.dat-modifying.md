@@ -46,7 +46,15 @@ Textures in .tex format (.dds), already separate from .arc, that`s the problem.
 
 Separate by bytes in HEX:
 
-0x0 - 0x4 (TEX. , archived - tEx of TeX) - signature of texture file
+0x0 - 0x4 (TEX. , archived - tEx of TeX) - signature of texture file (unknown?)
+
+TEX files separated by 2 types: 
+
+some of them comes with tEx or TeX header and nex to it some trash unknown bytes.
+
+But in some cases there is regular "TEX.к" headers (use 54 45 58 00 9D), and after 8 bytes offset there is its size (height x width).
+
+Uncompressed automatically:
 
 0x5 - 0x1B - unknown raw data (maybe texture dimensions? idk lol)
 
@@ -54,11 +62,10 @@ Separate by bytes in HEX:
 
 0x3C - end - Texture itself (pixel data in DXT1?) - for 42 (43)K - currently known as 128x64
 
-0x3C - end - Texture itself (pixel data in DXT1?) - for 21 (22)K - currently known as 128x64
+0x3C - end - Texture itself (pixel data in DXT1?) - for 21 (22)K - currently known as 64x64
 
+0x38 - end - Texture itself (pixel data in DXT1?) - for 10 (11)K - currently known as 64x32 - some can use 0x3C
 
-0x38 - end - Texture itself (pixel data in DXT1?) - for 10 (11)K - currently known as 128x64 - some can use 0x3C
-
-0x68 - end - Texture itself (pixel data in DXT1?) - for 2 (3)K - currently known as 128x64 - some can use 0x3C
+0x68 - end - Texture itself (pixel data in DXT1?) - for 2 (3)K - currently known as 32x16 - some can use 0x3C
 
 The problem is strange sequence of bytes inside, and I still can`t figure it out. :C
