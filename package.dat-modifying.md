@@ -50,4 +50,15 @@ Separate by bytes in HEX:
 
 0x5 - 0x1B - unknown raw data (maybe texture dimensions? idk lol)
 
-0x1C - end - Texture itself (pixel data in DXT1?still guessing, mre likely DXT5)
+0x1C - end - Texture itself (pixel data in DXT1?) - for 512 (513)K
+
+0x3C - end - Texture itself (pixel data in DXT1?) - for 42 (43)K - currently known as 128x64
+
+0x3C - end - Texture itself (pixel data in DXT1?) - for 21 (22)K - currently known as 128x64
+
+
+0x38 - end - Texture itself (pixel data in DXT1?) - for 10 (11)K - currently known as 128x64 - some can use 0x3C
+
+0x68 - end - Texture itself (pixel data in DXT1?) - for 2 (3)K - currently known as 128x64 - some can use 0x3C
+
+The problem is strange sequence of bytes inside, and I still can`t figure it out. :C
