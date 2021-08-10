@@ -20,6 +20,16 @@ Each file have its signature (so you can find them through hex editor), but they
 
 So there comes current limitation: **modded files has to be equal or less size than original ones.**
 
+##Perform unpack of package.dat & package2.dat
+
+1. Download QuickBMS on http://aluigi.altervista.org/quickbms.htm
+
+2.Download QuickBMS REV2 script on http://aluigi.altervista.org/bms/resident_evil_rev2_vita.bms to quickbms folder.Also place package.dat here
+
+3.Perform quickbms.exe resident_evil_rev2_vita.bms package.dat c:\output_folder
+
+C:\output_folder - folder with unpacked files.
+
 ## Modifying sounds
 
 Sounds store in WAV format, with RIFF signature.Most of them have 12KHz frequency and 36Kbps for mono and 72 Kbps for stereo bitrate.
@@ -39,6 +49,9 @@ _Usage:_
 5.As you found file you need to replace, open the old one with HxD, open package.dat, and search for this sound inside package.dat since it is uncompressed.
 6.Convert new sound to .wav 
 
+7.Change all old bytes (or less) with your new sound.
+
+Maybe someday Ill write a python script for this.
 
 ## Modifying textures
 
@@ -68,4 +81,6 @@ Uncompressed automatically:
 
 0x68 - end - Texture itself (pixel data in DXT1?) - for 2 (3)K - currently known as 32x16 - some can use 0x3C
 
-The problem is strange sequence of bytes inside, and I still can`t figure it out. :C
+The problem is strange sequence of bytes inside, and I still can`t figure it out. :C It looks like it IS broken and compressed inside archive, so you cant just guess everything by how it looks.Example of title screen texture:
+
+![](https://github.com/mrdivdiz/Revelations2Fix/blob/main/images-wiki/fuckingtex.jpg) 
