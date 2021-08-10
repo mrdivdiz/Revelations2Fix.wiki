@@ -35,3 +35,9 @@ Noticeable FPS drop in first cutscene in full resolution, but game still playabl
 ![](https://github.com/mrdivdiz/Revelations2Fix/blob/main/images-wiki/sample4.png)
 
 Heavy FPS drop with full resolution.30 FPS in half res, but there are much places with same drops not related with resolution.
+
+##FPS
+
+Patching FPS is another pain in ass.
+
+sceDisplaySetFrameBuf_withWait() or patching SetFrameBuf to NOP doesnt work -> game use its own custom FPS limitation system.
