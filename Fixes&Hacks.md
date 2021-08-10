@@ -1,8 +1,8 @@
-##Dirty hacks
+## Dirty hacks
 
 Not recommended to use, though if you are desperate for something...
 
-###Sound RIP Hack
+### Sound RIP Hack
 
 Differences: Ripped almost all sounds
 
